@@ -1,4 +1,3 @@
-package audience;
 public class Rectangle_Test {
 
 public static void main(String[] args) {
