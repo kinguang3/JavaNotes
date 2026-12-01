@@ -1,5 +1,5 @@
 // Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
-package audience;
+
 public class Rectangle {
    double width = (double)1.0F;
    double height = (double)1.0F;
